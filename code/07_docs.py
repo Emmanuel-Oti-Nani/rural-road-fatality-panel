@@ -235,10 +235,6 @@ See [docs/LIMITATIONS.md](docs/LIMITATIONS.md) before using or citing anything h
 {A['name']} ({'2026'}). *U.S. Rural Road Fatality County Panel, 2015-2024* (Version {VERSION}) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23547650. See `CITATION.cff`.
 
 Validation study: {A['name']} (2026). *How Rural Is Rural? Agreement Between the FARS Rural/Urban Label and 2020 Census Urban Areas for U.S. Traffic Deaths, 2015–2024* [Preprint]. EarthArXiv. https://doi.org/10.31223/X5RV4C
-
-## Use of AI tools
-
-Claude (Anthropic) assisted with writing code, assembling data, and drafting documentation. {A['name']} designed the join rules, reviewed every flagged county, verified the published figures against the FARS source files, and is responsible for the content.
 """
     open(os.path.join(ROOT, "README.md"), "w").write(readme)
 
